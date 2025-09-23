@@ -1,0 +1,138 @@
+.login-panel {
+  min-height: 100vh;
+
+  background: $base-color;
+}
+
+.login-panel .x-panel {
+  background: $text-color;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.login-panel .x-panel .x-panel-header {
+  background: $base-color;
+  border-bottom: 1px solid $border-color;
+  border-radius: 8px 8px 0 0;
+}
+
+.login-panel .x-form-item-label {
+  padding-left: 10px;
+
+  font-weight: 500;
+  color: $background-dark-color;
+}
+
+.x-form-item-label-text {
+  padding-left: 5px;
+}
+
+.login-panel .x-form-text {
+  padding: 8px 12px;
+
+  border: 1px solid $border-color;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.login-panel .x-btn-default-small {
+  padding: 8px 16px;
+
+  color: $text-color;
+
+  background: $base-color;
+  border-color: $base-color;
+  border-radius: 4px;
+}
+
+.login-panel .x-btn-default-small:hover {
+  background: $base-color;
+  border-color: $base-color;
+}
+
+.x-grid-cell {
+  padding: 8px;
+
+  cursor: pointer;
+}
+
+.x-grid-header-ct {
+  background: $background-light-color;
+  border-bottom: 2px solid $border-color;
+}
+
+.x-column-header {
+  padding: 12px 8px;
+
+  font-weight: 600;
+  color: $background-dark-color;
+}
+
+.x-toolbar {
+  padding: 8px;
+
+  background: $background-light-color;
+  border-bottom: 1px solid $border-color;
+}
+
+.x-btn-default-small {
+  padding: 6px 12px;
+  margin: 0 4px;
+
+  color: $text-color;
+
+  background: $background-light-color;
+  border-color: $background-dark-color;
+  border-radius: 4px;
+}
+
+.x-btn-default-small:hover {
+  color: $text-color;
+
+  background: $background-dark-color;
+  border-color: $background-dark-color;
+}
+
+.x-tab {
+  margin-right: 2px;
+
+  border-radius: 4px 4px 0 0;
+}
+
+.x-tab-active {
+  background: $text-color;
+  border-bottom-color: $text-color;
+}
+
+.x-form-item-label {
+  font-weight: 500;
+  color: $background-dark-color;
+}
+
+.x-form-text, .x-form-field {
+  padding: 8px 12px;
+
+  border: 1px solid $border-color;
+  border-radius: 4px;
+}
+
+.x-form-text:focus, .x-form-field:focus {
+  border-color: $base-color;
+  box-shadow: 0 0 0 0.2rem rgba(74, 144, 226, 0.25);
+}
+
+.x-window {
+  border-radius: 8px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+}
+
+.x-window-header {
+  background: $background-light-color;
+  border-bottom: 1px solid $border-color;
+  border-radius: 8px 8px 0 0;
+}
+
+.x-window-header-title {
+  font-weight: 600;
+  color: $background-dark-color;
+}

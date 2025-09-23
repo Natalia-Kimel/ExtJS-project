@@ -1,6 +1,0 @@
-Ext.define('ExtJS-project.view.main.detail.DetailView', {
-	extend: 'Ext.Container',
-	xtype: 'detailview',
-	cls: 'detailview',
-	html: 'detailview'
-});
